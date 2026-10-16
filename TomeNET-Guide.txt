@@ -1,7 +1,7 @@
 .==========================================================================+--.
 |                              TomeNET Guide                               |
 +==========================================================================+-
-| Latest update: 3. October 2026 - written by C. Blue (c_blue@gmx.net)     |
+| Latest update: 16. October 2026 - written by C. Blue (c_blue@gmx.net)    |
 | for TomeNET version v4.9.4 - official websites are:                      :
 | https://www.tomenet.eu/ (official main site, formerly www.tomenet.net)
 | https://muuttuja.org/tomenet/ (Mikael's TomeNET site)
@@ -296,7 +296,7 @@ more details see "PROBLEM 77".
  In 2022, an official server located in the APAC (Asia-Pacific) region was
  added, its hostname is "apac.tomenet.eu" (92.38.178.77).
  In 2024, another official server located in North America (NA) region was
- added, its hostname is "na.tomenet.eu" (64.227.81.46).
+ added, its hostname is "na.tomenet.eu" (201.79.37.186).
 
 -You should now see a list of available TomeNET servers (except if you used
  TomeNET-direct.bat, which will always connect you directly to the first main
@@ -5261,7 +5261,7 @@ On Mac OS X you run the 'TomeNET.command' file, on Linux the 'tomenet' binary.
  The official asia-pacific server's hostname is "apac.tomenet.eu"
   and its IP address is 92.38.178.77.
  The official north american server's hostname is "na.tomenet.eu"
-  and its IP address is 64.227.81.46.)
+  and its IP address is 201.79.37.186.)
 
 You should now see a list of available TomeNET servers (except if you used
 TomeNET-direct.bat, which will always connect you directly to the first main
@@ -6196,7 +6196,7 @@ light weapon, for example one of these:
  -dagger or main gauche (sword class),
  -whip (blunt class),
  -cleaver (axe class) or
- -spear (polearm class).
+ -sickle (polearm class).
 (For more information about the different weapon classes see (5.1a).)
 Sometimes it is even possible to start out with 3 BpR (warriors mostly).
 
@@ -21497,7 +21497,7 @@ create a character!):
     - Daggers (Sword-mastery)
     - Whips (Blunt-mastery)
     - Cleavers (Axe-mastery)
-    - Spears (Polearm-mastery)
+    - Sickles (Polearm-mastery)
     Dual-wielding requires light armour. This should be adequate until you find
     some heavy armour in the dungeon, then you can switch back to 1-handed
     weapon with a shield (or to a 2-handed weapon if you have excessive enough
@@ -27461,9 +27461,9 @@ Beginners (level 1)
   Note that martial arts users can only use boomerangs, other ranged weapons
   will nullify their Martial Arts skills.
 + An appropriate melee weapon (except if using martial arts, eg Druids!)
-  Check out how many blows per round you get with a light dagger, whip,
-  cleaver or spear, depending on your favourite weapon class. If you get more
-  BpR than with your starter weapon, switch!
+  Check out how many blows per round you get with the lightest weapons, such as
+  a dagger, whip, cleaver or sickle, depending on your favourite weapon class.
+  If you get more BpR than with your starter weapon, switch!
   If your character has only one blow per round even with light weapons, choose
   a heavy weapon that can deal more damage in one blow. If your character is
   low on strength, pay attention that you don't buy a weapon that is too heavy
@@ -29532,7 +29532,7 @@ Solution:   The meta-server might be down or a DNS problem might be occuring
             or via its IP address 92.38.178.77.
             If you get better latency to the NA region, you can alternatively
             pick the north american server:   na.tomenet.eu
-            or via its IP address 64.227.81.46.
+            or via its IP address 201.79.37.186.
             Make sure your TomeNET.ini file contains the correct server port,
             usually 18348! This port isn't needed if you use the meta-list to
             choose a server to connect to, but it's important if you connect
@@ -29559,7 +29559,7 @@ Solution:   The meta-server might be down or a DNS problem might be occuring
             pick the north american server:
             TomeNET.exe na.tomenet.eu
             or via its IP address:
-            TomeNET.exe 64.227.81.46
+            TomeNET.exe 201.79.37.186
 PROBLEM 12: The main window doesn't display the floor dots in town and in
             certain dungeons, like the Training Tower and Angband. Further,
             fields are sometimes not redrawn correctly, resulting in fake
